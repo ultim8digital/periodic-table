@@ -167,3 +167,6 @@ html:lang(ja) .closing h2,html:lang(zh) .closing h2,html:lang(ko) .closing h2{fo
 .floating-note>div{min-width:0;overflow-wrap:anywhere}
 .faq-list summary,.screen-caption{overflow-wrap:anywhere}
 .mobile-menu nav a{overflow-wrap:anywhere}
+
+.lesson-topic-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.75rem 2rem;padding-inline-start:1.2rem;margin:0 0 1.25rem}
+.lesson-topic-links a{text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
